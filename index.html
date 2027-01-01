@@ -10544,6 +10544,10 @@ html.jh-open .jh-pf-hdr-wrap{visibility:hidden;pointer-events:none}
 #jh-root [data-deck="pqc-ai-security"] .pqc-ov-s11 { padding: 78px 56px 54px; gap: 10px; }
 #jh-root [data-deck="pqc-ai-security"] .pqc-m-top { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; }
 #jh-root [data-deck="pqc-ai-security"] .pqc-ov-s11 h2 { font-size: 40px; margin: 2px 0 0; }
+#jh-root [data-deck="pqc-ai-security"] .pqc-m-actions { display: flex; align-items: center; gap: 10px; flex: none; }
+#jh-root [data-deck="pqc-ai-security"] #pqc-m-details { min-width: 142px; text-align: center; }
+#jh-root [data-deck="pqc-ai-security"] #pqc-m-details[aria-expanded="false"] { background: #ffffff; color: #0a1f44; border-color: #0088c2; }
+#jh-root [data-deck="pqc-ai-security"] .pqc-m-actions button:focus-visible { outline: 3px solid #0a1f44; outline-offset: 2px; }
 #jh-root [data-deck="pqc-ai-security"] .pqc-m-stage { position: relative; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; }
 #jh-root [data-deck="pqc-ai-security"] .pqc-m-svg { width: 100%; height: 100%; max-height: 706px; display: block; }
 #jh-root [data-deck="pqc-ai-security"] .pqc-m-zone { fill: #f6f8fb; stroke: #cfd9e6; stroke-width: 1.8; }
@@ -11796,6 +11800,7 @@ https://t.co/9khmzkyFmr</span> <a href="https://x.com/AnthropicAI/status/2128328
     </div>
     <div class="pqc-m-actions" data-pqc-interactive="1">
       <button type="button" class="pqc-ov-btn-sm" id="pqc-m-touchall" aria-pressed="false">Show all crypto touchpoints</button>
+      <button type="button" class="pqc-ov-btn-sm" id="pqc-m-details" aria-controls="pqc-m-drawer" aria-keyshortcuts="P" title="Hide or show hotspot details (P)">Hide details</button>
     </div>
   </div>
 
@@ -12766,7 +12771,7 @@ https://t.co/9khmzkyFmr</span> <a href="https://x.com/AnthropicAI/status/2128328
     <aside class="pqc-m-drawer" id="pqc-m-drawer" hidden aria-live="polite">
       <div class="pqc-m-dhead">
         <span class="pqc-m-dnum" id="pqc-m-dnum">HOTSPOT 1 OF 6</span>
-        <button type="button" class="pqc-m-dclose" id="pqc-m-dclose" aria-label="Close hotspot details">✕</button>
+        <button type="button" class="pqc-m-dclose" id="pqc-m-dclose" aria-label="Hide hotspot details" title="Hide details (P)">✕</button>
       </div>
       <h3 id="pqc-m-dtitle"></h3>
       <div class="pqc-m-dgrid" id="pqc-m-dbody"></div>
@@ -12788,7 +12793,7 @@ https://t.co/9khmzkyFmr</span> <a href="https://x.com/AnthropicAI/status/2128328
 
   <aside class="notes"><ul>
     <li><strong>Value proposition:</strong> Shows engineers a realistic enterprise network architecture poster (device, network, edge, data-center, identity, and security-ops icons connected by live traffic and trust paths) and turns that sprawl into 6 actionable PQC upgrade hotspots grounded in NSA and NIST guidance.</li>
-    <li><strong>Flow:</strong> Arrives on the full architecture diagram. Hover or click any icon to read a 20px tooltip naming the cryptography it uses. Click “Show all crypto touchpoints” to drop lock markers on the diagram nodes and animate the traffic paths at once. Press E for Engineer Mode protocol labels on the links. Advancing (Right arrow / Space / Click) — or clicking any of the 6 numbered circles directly ON the diagram or the bottom pills — steps through Hotspots 1–6 (dimming non-active nodes, animating traffic along the path, and opening the 20px detail drawer), followed by Advance 7 (All 6 Summary).</li>
+    <li><strong>Flow:</strong> Arrives on the full architecture diagram. Hover or click any icon to read a 20px tooltip naming the cryptography it uses. Click “Show all crypto touchpoints” to drop lock markers on the diagram nodes and animate the traffic paths at once. Press E for Engineer Mode protocol labels on the links. Advancing (Right arrow / Space / Click) — or clicking any of the 6 numbered circles directly ON the diagram or the bottom pills — steps through Hotspots 1–6 (dimming non-active nodes, animating traffic along the path, and opening the 20px detail drawer), followed by Advance 7 (All 6 Summary). For clean screenshots, click the drawer’s X, click “Hide details” at the top right, or press P. The selected hotspot stays highlighted and its traffic keeps animating, and details remain hidden as you move through Hotspots 1–6 and the summary. Click “Show details”, press P again, or click the same active hotspot circle or pill to bring the drawer back. Hovering over an icon still shows its tooltip. Leaving and returning to this slide restores the default, with details shown.</li>
     <li><strong>Sources:</strong> <a href="https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF" target="_blank" rel="noopener">NSA CSA PP-26-4956 (Dec 2, 2026)</a> · <a href="https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography" target="_blank" rel="noopener">USG Follow-Up Joint Statement (Dec 30, 2026)</a> · <a href="https://csrc.nist.gov/projects/crypto-transitions/timelines" target="_blank" rel="noopener">NIST Transition Timelines (Dec 30, 2026)</a> · <a href="https://www.ietf.org/rfc/rfc10024.html" target="_blank" rel="noopener">IETF RFC 10024</a> · <a href="https://csrc.nist.gov/pubs/sp/800/208/final" target="_blank" rel="noopener">NIST SP 800-208 (LMS/XMSS)</a> · <a href="https://www.akamai.com/blog/security/post-quantum-readiness-akamai-deployment" target="_blank" rel="noopener">Akamai PQC Readiness (Dec 3, 2026)</a></li>
   </ul></aside>
 </section>
@@ -17682,6 +17687,10 @@ window.addEventListener('keydown',function(e){
   else if(k==='e'||k==='E'){e.preventDefault();setEng(!eng);}
   else if(k==='f'||k==='F'){e.preventDefault();if(!document.fullscreenElement){if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen().catch(function(){});}else if(document.exitFullscreen)document.exitFullscreen().catch(function(){});}
   else if(k==='h'||k==='H'){e.preventDefault();home();}
+  else if((k==='p'||k==='P')&&!e.shiftKey&&open==='pqc-ai-security'&&decks[open]&&decks[open].slides[cur]&&decks[open].slides[cur].dataset.kind==='enterprise-crypto-map'){
+    e.preventDefault();
+    if(!e.repeat)decks[open].slides[cur].dispatchEvent(new Event('pqc-toggle-details'));
+  }
   else if(k==='Escape'){if(skipIsOpen()){e.preventDefault();closeSkip();return;}if(notesEl.classList.contains('jh-on'))notesEl.classList.remove('jh-on');}
 },true);
 root.addEventListener('keydown',function(e){e.stopPropagation();});
@@ -25806,6 +25815,29 @@ JH.register(SLUG,{
         var tip = sec.querySelector('#pqc-m-tip');
         var touchBtn = sec.querySelector('#pqc-m-touchall');
         var closeBtn = sec.querySelector('#pqc-m-dclose');
+        var detailsBtn = sec.querySelector('#pqc-m-details');
+        var detailsHidden = false;
+        var currentSpot = 0;
+        var suppressTips = false;
+        var returnTipSuppressed = false;
+        var mouseX = null, mouseY = null, suppressX = null, suppressY = null;
+
+        function renderDetails() {
+          drawer.hidden = currentSpot === 0 || detailsHidden;
+          detailsBtn.textContent = detailsHidden ? 'Show details' : 'Hide details';
+          detailsBtn.setAttribute('aria-expanded', detailsHidden ? 'false' : 'true');
+        }
+        function clearTipUntilMove() {
+          tip.hidden = true;
+          suppressTips = true;
+          suppressX = mouseX;
+          suppressY = mouseY;
+        }
+        function setDetailsHidden(hidden) {
+          detailsHidden = hidden;
+          clearTipUntilMove();
+          renderDetails();
+        }
 
         var SPOTS = {
           1: {
@@ -25878,6 +25910,8 @@ JH.register(SLUG,{
 
         function setSpot(n) {
           tip.hidden = true;
+          currentSpot = n;
+          if (detailsHidden) clearTipUntilMove();
           pills.forEach(function (p) { p.classList.toggle('is-active', parseInt(p.dataset.mGo, 10) === n); });
           pins.forEach(function (p) { p.classList.toggle('is-active', n === 7 || parseInt(p.dataset.mGo, 10) === n); });
           if (n === 0) {
@@ -25904,7 +25938,7 @@ JH.register(SLUG,{
             var ak = sec.querySelector('#pqc-m-dak');
             ak.hidden = false;
             ak.textContent = 'Start with Hotspot 1 & external discovery — highest coverage for the lowest effort.';
-            drawer.hidden = false;
+            drawer.hidden = detailsHidden;
             return;
           }
           var s = SPOTS[n];
@@ -25923,16 +25957,34 @@ JH.register(SLUG,{
           }).join('');
           var akEl = sec.querySelector('#pqc-m-dak');
           if (s.ak) { akEl.hidden = false; akEl.textContent = s.ak; } else { akEl.hidden = true; }
-          drawer.hidden = false;
+          drawer.hidden = detailsHidden;
         }
 
+        function chooseSpot(n, ev) {
+          if (n !== 0 && detailsHidden && currentSpot === n) detailsHidden = false;
+          setSpot(n);
+          renderDetails();
+        }
         pills.forEach(function (p) {
-          p.addEventListener('click', function () { setSpot(parseInt(p.dataset.mGo, 10)); });
+          p.addEventListener('click', function (ev) { chooseSpot(parseInt(p.dataset.mGo, 10), ev); });
         });
         pins.forEach(function (p) {
-          p.addEventListener('click', function (ev) { ev.stopPropagation(); setSpot(parseInt(p.dataset.mGo, 10)); });
+          p.addEventListener('click', function (ev) { ev.stopPropagation(); chooseSpot(parseInt(p.dataset.mGo, 10), ev); });
         });
-        if (closeBtn) closeBtn.addEventListener('click', function () { setSpot(0); });
+        if (closeBtn) closeBtn.addEventListener('click', function (ev) {
+          ev.stopPropagation();
+          setDetailsHidden(true);
+          /* Keep keyboard focus available without drawing focus on a diagram node. */
+          if (ev.detail === 0) detailsBtn.focus({ preventScroll: true });
+        });
+        detailsBtn.addEventListener('click', function (ev) {
+          ev.stopPropagation();
+          setDetailsHidden(!detailsHidden);
+        });
+        function toggleDetails() {
+          if (sec.classList.contains('active')) setDetailsHidden(!detailsHidden);
+        }
+        sec.addEventListener('pqc-toggle-details', toggleDetails);
         if (touchBtn) {
           touchBtn.addEventListener('click', function () {
             var on = sec.classList.toggle('is-touchall');
@@ -25954,18 +26006,98 @@ JH.register(SLUG,{
           tip.style.left = left + 'px';
           tip.style.top = top + 'px';
         }
+        document.addEventListener('mousemove', function (ev) {
+          mouseX = ev.clientX;
+          mouseY = ev.clientY;
+          if (!suppressTips) return;
+          if (suppressX === null || suppressY === null) {
+            suppressX = mouseX;
+            suppressY = mouseY;
+            return;
+          }
+          if (Math.abs(mouseX - suppressX) <= 1 && Math.abs(mouseY - suppressY) <= 1) return;
+          suppressTips = false;
+          returnTipSuppressed = false;
+          if (detailsHidden && sec.classList.contains('active') && ev.target && ev.target.closest) {
+            var nd = ev.target.closest('.pqc-m-node');
+            if (nd && sec.contains(nd)) showTip(nd, ev);
+          }
+        }, true);
         nodes.forEach(function (nd) {
-          nd.addEventListener('mouseenter', function (ev) { showTip(nd, ev); });
-          nd.addEventListener('focus', function (ev) { showTip(nd, ev); });
+          nd.addEventListener('mouseenter', function (ev) {
+            if (!detailsHidden && !returnTipSuppressed || detailsHidden && !suppressTips) showTip(nd, ev);
+          });
+          nd.addEventListener('focus', function (ev) {
+            if (detailsHidden && !nd.matches(':focus-visible')) return;
+            showTip(nd, ev);
+          });
           nd.addEventListener('mouseleave', function () { tip.hidden = true; });
           nd.addEventListener('blur', function () { tip.hidden = true; });
           nd.addEventListener('click', function (ev) {
             ev.stopPropagation();
+            returnTipSuppressed = false;
             showTip(nd, ev);
           });
         });
 
+        /* Fit only these two heading labels, including when the browser uses a wider fallback font. */
+        var fitHeadings = [].slice.call(sec.querySelectorAll('.pqc-a-ztitle')).filter(function (t) {
+          return t.textContent === 'INTERNET & NETWORKS' || t.textContent === 'EDGE & DELIVERY TIER';
+        }).map(function (t) {
+          return {
+            t: t,
+            z: sec.querySelector(t.textContent === 'INTERNET & NETWORKS' ? '.pqc-a-zcloud' : '.pqc-a-zedge')
+          };
+        });
+        function fitZoneHeadings() {
+          fitHeadings.forEach(function (h) {
+            var t = h.t, z = h.z;
+            if (!z) return;
+            t.style.removeProperty('font-size');
+            t.style.removeProperty('letter-spacing');
+            var right = z.x.baseVal.value + z.width.baseVal.value - 14;
+            var bb = t.getBBox();
+            if (!bb.width || bb.x + bb.width <= right) return;
+            t.style.letterSpacing = '0';
+            bb = t.getBBox();
+            if (bb.x + bb.width <= right) return;
+            var size = Math.floor(16 * (right - bb.x) / bb.width * 100) / 100;
+            t.style.fontSize = size + 'px';
+            bb = t.getBBox();
+            while (bb.x + bb.width > right && size > 8) {
+              size -= 0.05;
+              t.style.fontSize = size.toFixed(2) + 'px';
+              bb = t.getBBox();
+            }
+          });
+        }
+
+        function isActiveClass(c) { return (c || '').split(/\s+/).indexOf('active') !== -1; }
+        new MutationObserver(function (records) {
+          var transitioned = false;
+          records.forEach(function (r, i) {
+            var after = i + 1 < records.length ? records[i + 1].oldValue : sec.getAttribute('class');
+            if (isActiveClass(r.oldValue) !== isActiveClass(after)) transitioned = true;
+          });
+          if (!transitioned) return;
+          detailsHidden = false;
+          returnTipSuppressed = true;
+          clearTipUntilMove();
+          /* When returning backwards, the engine restores the last step. */
+          if (sec.classList.contains('active')) {
+            currentSpot = sec.querySelectorAll('.pqc-ov-step.on').length;
+          }
+          renderDetails();
+          fitZoneHeadings();
+        }).observe(sec, { attributes: true, attributeOldValue: true, attributeFilter: ['class'] });
+
+        if (document.fonts) {
+          document.fonts.ready.then(fitZoneHeadings);
+          if (document.fonts.addEventListener) document.fonts.addEventListener('loadingdone', fitZoneHeadings);
+        }
         observeFrags(sec, setSpot);
+        renderDetails();
+        fitZoneHeadings();
       })();
 
       /* ---------- Slide 12: Hands-On Verification Lab ---------- */
