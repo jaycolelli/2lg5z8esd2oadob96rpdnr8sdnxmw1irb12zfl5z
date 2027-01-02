@@ -24408,6 +24408,33 @@ JH.register(SLUG,{
           btn.setAttribute('aria-pressed', on ? 'true' : 'false');
         });
       });
+      /* pqc-nsa-unflip: moving to any other part of slide 2 turns the Why Now cards back to their fronts */
+      function unflipWhy() {
+        sec.querySelectorAll('.pqc-nsa-flip.pqc-flipped').forEach(function (b) {
+          b.classList.remove('pqc-flipped');
+          b.setAttribute('aria-pressed', 'false');
+        });
+      }
+      Array.prototype.forEach.call(sec.querySelectorAll('.frag'), function (f) {
+        if (f.classList.contains('pqc-nsa-why') || f.classList.contains('pqc-nsa-intro-marker')) return;
+        var was = f.classList.contains('on');
+        new MutationObserver(function () {
+          var now = f.classList.contains('on');
+          if (now !== was) { was = now; unflipWhy(); }
+        }).observe(f, { attributes: true, attributeFilter: ['class'] });
+      });
+      sec.addEventListener('click', function (e) {
+        var t = e.target;
+        if (!t || !t.closest || t.closest('.pqc-nsa-flip')) return;
+        if (t.closest('[data-pqc-interactive]')) unflipWhy();
+      }, true);
+      (function () {
+        var wasActive = sec.classList.contains('active');
+        new MutationObserver(function () {
+          var a = sec.classList.contains('active');
+          if (a !== wasActive) { wasActive = a; if (!a) unflipWhy(); }
+        }).observe(sec, { attributes: true, attributeFilter: ['class'] });
+      })();
       var detail = sec.querySelector('#pqc-nsa-detail');
       var prompt = detail.querySelector('.pqc-nsa-prompt');
       var body = detail.querySelector('.pqc-nsa-detailbody');
